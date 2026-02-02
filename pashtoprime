@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Name</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background: #0f0f0f;
+      font-family: Arial, sans-serif;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      text-align: center;
+      width: 320px;
+    }
+    img {
+      width: 110px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+    a {
+      display: block;
+      background: #ff0050;
+      color: white;
+      padding: 14px;
+      margin: 10px 0;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    a:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://via.placeholder.com/110" alt="Profile">
+    <h2>Your Name</h2>
+    <a href="https://youtube.com">YouTube</a>
+    <a href="https://tiktok.com">TikTok</a>
+    <a href="https://instagram.com">Instagram</a>
+  </div>
+</body>
+</html>
